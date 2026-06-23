@@ -1,0 +1,11 @@
+â¤é¤Í¹à«ç»µì
+CODECONCEPT
+
+ABSTRACT
+
+     This project aims to create a 2D game-based learning tool that helps beginners understand programming concepts such as data types, if-else statements, arrays/lists, flow of control, and loops. Since many new learners often struggle with these ideas or form misconceptions early on, the game is designed to present each concept more visually and intuitively. The study also explores how learners interact with the game and how satisfied they are with this style of learning.
+     The development followed a structured design process, beginning with an analysis of common learning difficulties and moving on to designing the game mechanics and learning activities. The prototype was built using Unity 2D
+     Based on these results, future versions of the game could include more content, greater challenges, and coverage of more advanced programming topics to support continued learning.
+     
+Keywords: Game-Based Learning, Programming Education, Fundamental Concepts
+

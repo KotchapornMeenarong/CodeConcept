@@ -1,0 +1,239 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\cc\\codeconcept\\assets\\scripts\\hintmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\hintmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\cc\\codeconcept\\assets\\scripts\\dropzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\dropzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\cc\\codeconcept\\assets\\scripts\\dragitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\dragitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\cc\\codeconcept\\assets\\scripts\\bugstepquizitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bugstepquizitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\cc\\codeconcept\\assets\\scripts\\energyquizitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\energyquizitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\cc\\codeconcept\\assets\\scripts\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\cc\\codeconcept\\assets\\scripts\\chargequizitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\chargequizitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\cc\\codeconcept\\assets\\scripts\\vartracequizitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\vartracequizitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\cc\\codeconcept\\assets\\scripts\\bugfinditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bugfinditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\DoorItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\DoorItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\cc\\codeconcept\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\asus\\desktop\\cc\\codeconcept\\assets\\scripts\\nestedifitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\nestedifitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\DoorItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\DoorItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DropZone.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\DropZone.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DropZone.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\DropZone.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DropZone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T16:26:00.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DragItem.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\DragItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DragItem.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\DragItem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DragItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T16:25:50.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HintManager.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\HintManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HintManager.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\HintManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HintManager.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAwwKsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T16:21:53.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BugStepQuizItem.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\BugStepQuizItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BugStepQuizItem.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\BugStepQuizItem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BugStepQuizItem.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAIAwwHYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T15:39:50.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EnergyQuizItem.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\EnergyQuizItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnergyQuizItem.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\EnergyQuizItem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnergyQuizItem.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAwwHUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T15:28:48.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChargeQuizItem.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\ChargeQuizItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ChargeQuizItem.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\ChargeQuizItem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ChargeQuizItem.cs",
+              "ViewState": "AgIAAIcBAAAAAAAAAAAYwBcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T14:48:05.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AudioManager.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AudioManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T14:44:56.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VarTraceQuizItem.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\VarTraceQuizItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\VarTraceQuizItem.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\VarTraceQuizItem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\VarTraceQuizItem.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAcwJcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T14:35:00.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Bugfinditem.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\Bugfinditem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bugfinditem.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\Bugfinditem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bugfinditem.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T14:31:15.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NestedIfItem.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\NestedIfItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NestedIfItem.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\NestedIfItem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NestedIfItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:43:03.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwMAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T06:31:28.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DoorItem.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\DoorItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DoorItem.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\DoorItem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DoorItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T14:24:57.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DoorItem.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\DoorItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DoorItem.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\CC\\CodeConcept\\Assets\\Scripts\\DoorItem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DoorItem.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAA5wHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:39:43.309Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
